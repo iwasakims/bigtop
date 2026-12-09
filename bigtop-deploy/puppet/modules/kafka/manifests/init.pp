@@ -58,7 +58,7 @@ class kafka {
       default => $bind_addr,
     }
     $log_dirs_real = $log_dirs ? {
-      undef   => "/tmp/kafka-logs",
+      undef   => "/var/lib/kafka/data",
       default => $log_dirs,
     }
     $meta_properties = "${split($log_dirs_real, ',')[0]}/meta.properties"
